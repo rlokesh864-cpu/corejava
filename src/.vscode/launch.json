@@ -1,0 +1,364 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Add2Darrays",
+            "request": "launch",
+            "mainClass": "Arrays.Add2Darrays",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Averageofarray",
+            "request": "launch",
+            "mainClass": "Arrays.Averageofarray",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "CommonMatrixElements",
+            "request": "launch",
+            "mainClass": "Arrays.CommonMatrixElements",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "MaxValueIndex",
+            "request": "launch",
+            "mainClass": "Arrays.MaxValueIndex",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Merge",
+            "request": "launch",
+            "mainClass": "Arrays.Merge",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Minlengthword",
+            "request": "launch",
+            "mainClass": "Arrays.Minlengthword",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "ReverseArray",
+            "request": "launch",
+            "mainClass": "Arrays.ReverseArray",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "SqurareMatrix",
+            "request": "launch",
+            "mainClass": "Arrays.SqurareMatrix",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Sumof2Darray",
+            "request": "launch",
+            "mainClass": "Arrays.Sumof2Darray",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Sumofarray",
+            "request": "launch",
+            "mainClass": "Arrays.Sumofarray",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "TwoDimensionalArray",
+            "request": "launch",
+            "mainClass": "Arrays.TwoDimensionalArray",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Dowhile",
+            "request": "launch",
+            "mainClass": "Loopingstatements.Dowhile",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Evennumbers",
+            "request": "launch",
+            "mainClass": "Loopingstatements.Evennumbers",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "ForEachLoop",
+            "request": "launch",
+            "mainClass": "Loopingstatements.ForEachLoop",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "ForLoop",
+            "request": "launch",
+            "mainClass": "Loopingstatements.ForLoop",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Primenumbers",
+            "request": "launch",
+            "mainClass": "Loopingstatements.Primenumbers",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Printnumbers",
+            "request": "launch",
+            "mainClass": "Loopingstatements.Printnumbers",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Reverseoddnumbers",
+            "request": "launch",
+            "mainClass": "Loopingstatements.Reverseoddnumbers",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "SquarematrixForeach",
+            "request": "launch",
+            "mainClass": "Loopingstatements.SquarematrixForeach",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Sumevennmbers",
+            "request": "launch",
+            "mainClass": "Loopingstatements.Sumevennmbers",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "whileLoop",
+            "request": "launch",
+            "mainClass": "Loopingstatements.whileLoop",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Addition",
+            "request": "launch",
+            "mainClass": "Programs.Addition",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Arithmetic",
+            "request": "launch",
+            "mainClass": "Programs.Arithmetic",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Bank",
+            "request": "launch",
+            "mainClass": "Programs.Bank",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "ConditionalStatements",
+            "request": "launch",
+            "mainClass": "Programs.ConditionalStatements",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "ConditionalStatements2",
+            "request": "launch",
+            "mainClass": "Programs.ConditionalStatements2",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Constructors",
+            "request": "launch",
+            "mainClass": "Programs.Constructors",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Dayname",
+            "request": "launch",
+            "mainClass": "Programs.Dayname",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Dowhile(1)",
+            "request": "launch",
+            "mainClass": "Programs.Dowhile",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "EvenOddCheck",
+            "request": "launch",
+            "mainClass": "Programs.EvenOddCheck",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Object",
+            "request": "launch",
+            "mainClass": "Programs.Object",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Operators",
+            "request": "launch",
+            "mainClass": "Programs.Operators",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Overload",
+            "request": "launch",
+            "mainClass": "Programs.Overload",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Studentresults",
+            "request": "launch",
+            "mainClass": "Programs.Studentresults",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "SwitchEvenOddCheck",
+            "request": "launch",
+            "mainClass": "Programs.SwitchEvenOddCheck",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Switchdayname",
+            "request": "launch",
+            "mainClass": "Programs.Switchdayname",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Userinput",
+            "request": "launch",
+            "mainClass": "Programs.Userinput",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "printstatements",
+            "request": "launch",
+            "mainClass": "Programs.printstatements",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "switchArithmetic",
+            "request": "launch",
+            "mainClass": "Programs.switchArithmetic",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "whileloop",
+            "request": "launch",
+            "mainClass": "Programs.whileloop",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "StaticExample",
+            "request": "launch",
+            "mainClass": "StaticNonStatic.StaticExample",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "CharacterCounter",
+            "request": "launch",
+            "mainClass": "String.CharacterCounter",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "CounntCharOccurances",
+            "request": "launch",
+            "mainClass": "String.CounntCharOccurances",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "CountCharacter",
+            "request": "launch",
+            "mainClass": "String.CountCharacter",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "Countwords",
+            "request": "launch",
+            "mainClass": "String.Countwords",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "EvenwordsArray",
+            "request": "launch",
+            "mainClass": "String.EvenwordsArray",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "ReverseEachWord",
+            "request": "launch",
+            "mainClass": "String.ReverseEachWord",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "ReverseString",
+            "request": "launch",
+            "mainClass": "String.ReverseString",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "StringModifier",
+            "request": "launch",
+            "mainClass": "String.StringModifier",
+            "projectName": "src_2f8adfe2"
+        },
+        {
+            "type": "java",
+            "name": "TrimString",
+            "request": "launch",
+            "mainClass": "String.TrimString",
+            "projectName": "src_2f8adfe2"
+        }
+    ]
+}
